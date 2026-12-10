@@ -1,0 +1,695 @@
+{
+  "_comment": "信息源清单。每个源由 core.fetch_source 按 kind 抓取：list=HTML列表页; direct=直连附件; json=JSON接口。文档见 docs/sources_doc.md。实测日期 2026-12-09。",
+  "sources": [
+    {
+      "id": "gd-gwy",
+      "name": "广东人社厅-公务员考试录用公告",
+      "region": "广东",
+      "type": "公务员",
+      "kind": "list",
+      "url": "https://rsks.gd.gov.cn/kswj/bkwj/index.html",
+      "url_pattern": "content/post_\\d+",
+      "title_keywords": [
+        "考试录用",
+        "公务员"
+      ],
+      "title_exclude": [
+        "报考须知",
+        "资格",
+        "面试",
+        "体检",
+        "成绩",
+        "违纪"
+      ],
+      "pages": 3,
+      "page_pattern": "index_{n}.html",
+      "enabled": true,
+      "city": "广东省级"
+    },
+    {
+      "id": "gd-sydw",
+      "name": "广东人社厅-事业单位集中招聘(直连)",
+      "region": "广东",
+      "type": "事业单位",
+      "kind": "direct",
+      "title": "广东省事业单位2026年集中公开招聘高校毕业生岗位表",
+      "page": "https://hrss.gd.gov.cn/",
+      "attachments": [
+        {
+          "url": "https://hrss.gd.gov.cn/attachment/0/605/605123/4848983.xlsx",
+          "name": "广东省事业单位2026年集中公开招聘高校毕业生岗位表.xlsx"
+        }
+      ],
+      "enabled": false,
+      "_note": "已抓取过的一次性公告，保留以备校验；日常靠各市列表源。",
+      "city": "广东省级"
+    },
+    {
+      "id": "gz-sydw",
+      "name": "广州人社局-事业单位公开招聘",
+      "region": "广东",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "https://rsj.gz.gov.cn/ywzt/rszdgg/sydwgkzp/index.html",
+      "url_pattern": "content/post_\\d+",
+      "title_keywords": [
+        "招聘"
+      ],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检",
+        "报考准备",
+        "重要提示",
+        "须知",
+        "引进急需"
+      ],
+      "pages": 2,
+      "page_pattern": "index_{n}.html",
+      "enabled": true,
+      "city": "广州"
+    },
+    {
+      "id": "fs-sydw",
+      "name": "佛山人社局-机关事业单位招录",
+      "region": "广东",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "https://hrss.foshan.gov.cn/zwgk/jgsydwzl/index.html",
+      "url_pattern": "content/post_\\d+",
+      "title_keywords": [],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检"
+      ],
+      "pages": 2,
+      "page_pattern": "index_{n}.html",
+      "enabled": true,
+      "city": "佛山"
+    },
+    {
+      "id": "dg-sydw",
+      "name": "东莞人社局-公开招聘",
+      "region": "广东",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://dghrss.dg.gov.cn/xwzx/gsgg/gkzp/index.html",
+      "url_pattern": "content/post_\\d+",
+      "title_keywords": [],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检"
+      ],
+      "pages": 2,
+      "page_pattern": "index_{n}.html",
+      "enabled": true,
+      "city": "东莞"
+    },
+    {
+      "id": "zh-sydw",
+      "name": "珠海人社局-公职招考",
+      "region": "广东",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "https://zhrsj.zhuhai.gov.cn/zw/tzgg/gzzk/index.html",
+      "url_pattern": "content/post_\\d+",
+      "title_keywords": [],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检"
+      ],
+      "pages": 2,
+      "page_pattern": "index_{n}.html",
+      "enabled": true,
+      "city": "珠海"
+    },
+    {
+      "id": "zj-sydw",
+      "name": "湛江人社局-机关事业单位招聘",
+      "region": "广东",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/rsj/zwgk/ztlm/gkzl/index.html",
+      "url_pattern": "content/post_\\d+",
+      "title_keywords": [],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检"
+      ],
+      "pages": 2,
+      "page_pattern": "index_{n}.html",
+      "enabled": true,
+      "city": "湛江"
+    },
+    {
+      "id": "zq-sydw",
+      "name": "肇庆人社局-事业单位招聘",
+      "region": "广东",
+      "type": "事业单位",
+      "kind": "json",
+      "url": "https://www.zhaoqing.gov.cn/zqrsj/gkmlpt/api/all/21206",
+      "pages": 2,
+      "page_param": "page",
+      "page_size": 100,
+      "title_keywords": [],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检"
+      ],
+      "enabled": true,
+      "city": "肇庆"
+    },
+    {
+      "id": "gx-sydw",
+      "name": "广西人事考试网-事业单位招聘",
+      "region": "广西",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://www.gxpta.com.cn/ksxm/sydwzpks/index.html",
+      "url_pattern": "t\\d+\\.html",
+      "title_keywords": [],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检",
+        "合格人员"
+      ],
+      "pages": 3,
+      "page_pattern": "index_{n}.html",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "广西省级"
+    },
+    {
+      "id": "gx-gwy",
+      "name": "广西人事考试网-公务员招录(2026专题)",
+      "region": "广西",
+      "type": "公务员",
+      "kind": "list",
+      "url": "http://www.gxpta.com.cn/ksxm/gwyzlks/gx2026ndkslygwyxdszt/",
+      "url_pattern": "t\\d+\\.html",
+      "title_keywords": [],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检",
+        "违纪"
+      ],
+      "pages": 1,
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "广西省级"
+    },
+    {
+      "id": "hn-sydw",
+      "name": "湖南人社厅-事业单位招聘",
+      "region": "湖南",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+      "url_pattern": "t\\d+_\\d+\\.html",
+      "title_keywords": [],
+      "title_exclude": [
+        "成绩",
+        "资格审核",
+        "拟聘",
+        "公示",
+        "资格复审",
+        "体检"
+      ],
+      "pages": 3,
+      "page_pattern": "index_{n}.html",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "湖南省级"
+    },
+    {
+      "id": "gk-scs",
+      "name": "国家公务员局-国考专题",
+      "region": "国考",
+      "type": "公务员",
+      "kind": "list",
+      "url": "http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html",
+      "enabled": false,
+      "_note": "腾讯EdgeOne JS挑战+专题页JS异步渲染，静态抓取拿不到公告列表，待攻克（用真实浏览器渲染或省级站转载兜底）。",
+      "city": "全国"
+    },
+    {
+      "id": "gd-hz-sydw",
+      "name": "惠州人社局-事业单位公开招聘",
+      "region": "广东",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rsj.huizhou.gov.cn/ywzt/sydwrsgl/index.html",
+      "url_pattern": "content/post_\\d+",
+      "title_keywords": [
+        "招聘",
+        "招录"
+      ],
+      "title_exclude": [
+        "成绩",
+        "名单",
+        "体检",
+        "拟聘",
+        "核减",
+        "面试",
+        "资格复审",
+        "资格审查",
+        "考察",
+        "公示",
+        "递补",
+        "有关事项",
+        "温馨提",
+        "证书"
+      ],
+      "pages": 3,
+      "page_pattern": "index_{n}.html",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "惠州"
+    },
+    {
+      "id": "gx-nanning",
+      "name": "南宁人社局-通知公告",
+      "region": "广西",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "https://rsj.nanning.gov.cn/tzgg/",
+      "url_pattern": "t\\d+\\.html",
+      "title_keywords": [
+        "事业单位",
+        "公开招聘",
+        "招聘",
+        "招录",
+        "人才",
+        "公告",
+        "简章"
+      ],
+      "title_exclude": [
+        "人事考试违纪",
+        "网站工作年度报表",
+        "无障碍",
+        "拟聘",
+        "公示",
+        "采购",
+        "询价",
+        "招标",
+        "中标"
+      ],
+      "pages": 5,
+      "page_start": 1,
+      "page_pattern": "index_{n}.html",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "南宁"
+    },
+    {
+      "id": "gx-liuzhou",
+      "name": "柳州人社局-事业单位招聘",
+      "region": "广西",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rsj.liuzhou.gov.cn/ztzl/ywzt/lzsrcfwhrspxkszx/sydwzp/zpjz/index.shtml",
+      "url_pattern": "t\\d+_\\d+\\.shtml",
+      "title_keywords": [
+        "事业单位",
+        "公开招聘",
+        "招聘",
+        "招录",
+        "公告",
+        "简章",
+        "人才"
+      ],
+      "title_exclude": [
+        "报名情况查询",
+        "补充公告",
+        "拟聘",
+        "成绩"
+      ],
+      "pages": 5,
+      "page_start": 1,
+      "page_pattern": "index_{n}.shtml",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "柳州"
+    },
+    {
+      "id": "gx-guilin",
+      "name": "桂林人社局-通知公告",
+      "region": "广西",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rsj.guilin.gov.cn/xwzx/tzgg/index.shtml",
+      "url_pattern": "t\\d+\\.shtml",
+      "title_keywords": [
+        "事业单位",
+        "公开招聘",
+        "招聘",
+        "招录",
+        "公务员",
+        "遴选",
+        "公告"
+      ],
+      "title_exclude": [
+        "人事考试违纪",
+        "职业技能",
+        "拟聘",
+        "成绩",
+        "职称",
+        "评审",
+        "拟任",
+        "任前",
+        "考核结果"
+      ],
+      "pages": 5,
+      "page_start": 1,
+      "page_pattern": "index_{n}.shtml",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "桂林"
+    },
+    {
+      "id": "gx-wuzhou",
+      "name": "梧州人社局-事业单位招聘",
+      "region": "广西",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rsj.wuzhou.gov.cn/sydwzp/index.shtml",
+      "url_pattern": "t\\d+\\.shtml",
+      "title_keywords": [
+        "事业单位",
+        "公开招聘",
+        "招聘",
+        "招录",
+        "公告",
+        "简章",
+        "人才"
+      ],
+      "title_exclude": [
+        "笔试合格分数线",
+        "联系我们",
+        "拟聘",
+        "成绩"
+      ],
+      "pages": 5,
+      "page_start": 1,
+      "page_pattern": "index_{n}.shtml",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "梧州"
+    },
+    {
+      "id": "gx-yulin",
+      "name": "玉林人社局-事业单位招考",
+      "region": "广西",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rsj.yulin.gov.cn/tszl/rsrc/sydwzk/index.shtml",
+      "url_pattern": "t\\d+\\.shtml",
+      "title_keywords": [
+        "事业单位",
+        "公开招聘",
+        "招聘",
+        "招录",
+        "公告",
+        "教师"
+      ],
+      "title_exclude": [
+        "三支一扶",
+        "仲裁",
+        "拟聘",
+        "成绩"
+      ],
+      "pages": 5,
+      "page_start": 1,
+      "page_pattern": "index_{n}.shtml",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "玉林"
+    },
+    {
+      "id": "gx-beihai",
+      "name": "北海人社局-考录招聘",
+      "region": "广西",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://www.beihai.gov.cn/xxgkbm/bhsrlzyhshbzj/rszl_33/klzp/index.shtml",
+      "url_pattern": "t\\d+\\.shtml",
+      "title_keywords": [
+        "事业单位",
+        "公开招聘",
+        "招聘",
+        "招录",
+        "公务员",
+        "公告"
+      ],
+      "title_exclude": [
+        "人事考试违纪",
+        "拟聘",
+        "成绩",
+        "笔试合格分",
+        "合格分数线",
+        "面试"
+      ],
+      "pages": 3,
+      "page_start": 1,
+      "page_pattern": "index_{n}.shtml",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "北海"
+    },
+    {
+      "id": "gx-qinzhou",
+      "name": "钦州人社局-事业单位考录招聘",
+      "region": "广西",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://www.qinzhou.gov.cn/zfxxgk/fdzdgknr_6/rsxx_17/sydwklzp/index.shtml",
+      "url_pattern": "t\\d+\\.shtml",
+      "title_keywords": [
+        "事业单位",
+        "公开招聘",
+        "招聘",
+        "招录",
+        "公务员",
+        "公告",
+        "紧缺人才"
+      ],
+      "title_exclude": [
+        "气象台",
+        "预警",
+        "雾",
+        "教育系统参加双选会",
+        "拟聘",
+        "成绩"
+      ],
+      "pages": 3,
+      "page_start": 1,
+      "page_pattern": "index_{n}.shtml",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "钦州"
+    },
+    {
+      "id": "hn-changsha-sydw",
+      "name": "长沙人社局-事业单位招聘",
+      "region": "湖南",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+      "url_pattern": "t\\d+_\\d+\\.html",
+      "title_keywords": [
+        "招聘",
+        "事业单位",
+        "选调",
+        "引进",
+        "考核招聘",
+        "备案制"
+      ],
+      "title_exclude": [
+        "拟聘用人员公示",
+        "体检",
+        "考察",
+        "成绩查询",
+        "面试公告",
+        "拟聘用",
+        "拟聘",
+        "名单公示"
+      ],
+      "pages": 3,
+      "page_start": 1,
+      "page_pattern": "index_{n}.html",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "长沙"
+    },
+    {
+      "id": "hn-changsha-gwy",
+      "name": "长沙人社局-公务员录用",
+      "region": "湖南",
+      "type": "公务员",
+      "kind": "list",
+      "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/gwyks_131380/",
+      "url_pattern": "t\\d+_\\d+\\.html",
+      "title_keywords": [
+        "公务员",
+        "录用",
+        "考录",
+        "遴选",
+        "招录"
+      ],
+      "title_exclude": [
+        "成绩查询",
+        "温馨提醒",
+        "温馨提示"
+      ],
+      "pages": 1,
+      "page_start": 1,
+      "page_pattern": "index_{n}.html",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "长沙"
+    },
+    {
+      "id": "hn-zhuzhou-sydw",
+      "name": "株洲人社局-事业单位管理",
+      "region": "湖南",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rsj.zhuzhou.gov.cn//c935/index.html",
+      "url_pattern": "c935/\\d{6,8}/i\\d+\\.html",
+      "title_keywords": [
+        "招聘",
+        "事业单位",
+        "选调",
+        "考核",
+        "引进"
+      ],
+      "title_exclude": [
+        "拟聘用人员公示",
+        "打印准考证",
+        "体检",
+        "成绩"
+      ],
+      "pages": 3,
+      "page_start": 2,
+      "page_pattern": "pages/{n}.html",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "株洲"
+    },
+    {
+      "id": "hn-yueyang-rsks",
+      "name": "岳阳人社局-人事考试",
+      "region": "湖南",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "https://rsj.yueyang.gov.cn/rsks/71684/index.htm",
+      "url_pattern": "content_\\d+\\.html",
+      "title_keywords": [
+        "招聘",
+        "事业单位",
+        "选调",
+        "考试",
+        "公告"
+      ],
+      "title_exclude": [
+        "成绩",
+        "拟聘",
+        "体检",
+        "考察公告"
+      ],
+      "pages": 3,
+      "page_start": 1,
+      "page_pattern": "index_{n}.htm",
+      "encoding": "gbk",
+      "enabled": true,
+      "city": "岳阳"
+    },
+    {
+      "id": "hn-shaoyang-sydw",
+      "name": "邵阳人社局-事业单位公开招聘",
+      "region": "湖南",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "https://rsj.shaoyang.gov.cn/syrsj/sydwgkzp/rlist.shtml",
+      "url_pattern": "sydwgkzp/20\\d{2}\\d{2}/[0-9a-f]+\\.shtml",
+      "title_keywords": [
+        "招聘",
+        "事业单位",
+        "选调",
+        "考核",
+        "引进"
+      ],
+      "title_exclude": [
+        "拟聘用人员公示",
+        "体检",
+        "资格复审",
+        "成绩"
+      ],
+      "pages": 3,
+      "page_start": 2,
+      "page_pattern": "rlist_{n}.shtml",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "邵阳"
+    },
+    {
+      "id": "hn-prov-rsksw",
+      "name": "湖南省人事考试网-综合公告",
+      "region": "湖南",
+      "type": "事业单位",
+      "kind": "list",
+      "url": "http://rst.hunan.gov.cn/rst/hnrsksw/c103094/rskswlist.html",
+      "url_pattern": "t\\d+_\\d+\\.html",
+      "title_keywords": [
+        "招聘",
+        "事业单位",
+        "公务员",
+        "考试",
+        "公告",
+        "招录"
+      ],
+      "title_exclude": [
+        "成绩",
+        "证书发放",
+        "打印"
+      ],
+      "pages": 3,
+      "page_start": 2,
+      "page_pattern": "rskswlist_{n}.html",
+      "encoding": "utf-8",
+      "enabled": true,
+      "city": "湖南省级"
+    }
+  ]
+}

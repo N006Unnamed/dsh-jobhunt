@@ -1,0 +1,22 @@
+# 运行时数据（不提交）
+data/output/
+data/seen*.json
+data/_manifest_backup/
+data/_test_seen*.json
+data/run_status.json
+data/task.xml
+data/.run-config.json
+data/config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# 敏感
+pat.txt
+*.pat
+
+# 系统
+.DS_Store
+Thumbs.db
+node_modules/
